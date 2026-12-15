@@ -1,6 +1,6 @@
 # Project Wingman
 
-Thirteen project management frameworks as boards in your chat, by Response Shift.
+Thirteen project management frameworks for project managers, as boards in your chat, by Response Shift.
 The boards, the checks they run and the optional Response Shift review are built on
 Response Shift's project management knowledge.
 

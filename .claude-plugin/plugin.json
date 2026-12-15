@@ -2,7 +2,7 @@
   "name": "project-wingman",
   "displayName": "Project Wingman",
   "version": "1.0.0",
-  "description": "Thirteen project management frameworks as boards in your chat: risk register, RAID log, work breakdown structure, project schedule, stakeholder map, RACI, status report and more. The board checks your entries as you work and marks what your agent filled in; your agent picks the framework and works from your board with you, and nothing on a board reaches a Response Shift model. Only when you ask for a Response Shift review is that board, with a short summary of your chat, sent to our reviewer. Free with any Response Shift account.",
+  "description": "Thirteen project management frameworks for project managers, as boards in your chat: risk register, RAID log, work breakdown structure, project schedule, stakeholder map, RACI, status report and more. The board checks your entries as you work and marks what your agent filled in; your agent picks the framework and works from your board with you, and nothing on a board reaches a Response Shift model. Only when you ask for a Response Shift review is that board, with a short summary of your chat, sent to our reviewer. Free with any Response Shift account.",
   "author": {
     "name": "Response Shift",
     "url": "https://responseshift.com"
