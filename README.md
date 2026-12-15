@@ -16,8 +16,8 @@ the board as your input and can reopen it with changes.
 
 Your boards go to your own agent, and nothing on a board reaches a Response Shift
 model. Your agent reviews a board when you ask it to. Only when you ask for a
-Response Shift review, on the board or through your agent, is that board, with a
-short summary of your chat, sent to our reviewer. A review costs Project Mastery
+Response Shift review, on the board or through your agent, is that board sent
+to our reviewer. A review costs Project Mastery
 credits, and a connection can ask for one only if you allowed it when you connected
 it or later on the Connections page.
 
