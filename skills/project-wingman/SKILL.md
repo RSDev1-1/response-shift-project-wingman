@@ -58,7 +58,9 @@ Look for the Project Wingman tools, also among tools you can search for or load.
 
 ## 6. No board? Work in text
 
-If no board appears, for example in a terminal, work through the framework's sections with the PM in the conversation, one at a time. The `open_framework` result lists the sections and the checks the board raised; tell the PM the checks.
+When a tool ends with the app asking the PM to sign in, the PM receives the board in the next turn after signing in, with the entries you pass then. Say that in one line. A PM who prefers not to sign in can work through the framework in text.
+
+If no board appears for another reason, for example in a terminal, work through the framework's sections with the PM in the conversation, one at a time. The `open_framework` result lists the sections and the checks the board raised; tell the PM the checks.
 
 ## 7. Projects, where the server lists them
 
