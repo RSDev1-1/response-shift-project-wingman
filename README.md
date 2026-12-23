@@ -12,6 +12,32 @@ owner, a task planned before what it depends on, a scope where most things are a
 Must. Nothing goes to your agent until you press Submit; your agent then works from
 the board as your input and can reopen it with changes.
 
+## What to ask, and what you get
+
+**See what could sink the project.** Ask:
+
+> Our office move is in six weeks. The landlord may hand over late, the cabling is not
+> certified and teams push back on shared desks. What worries you most?
+
+A risk register opens with the three risks. You rate them. It ranks them and shows high
+risks with no owner.
+
+**Send a status update your sponsor can act on.** Ask:
+
+> User testing is done, the data migration slipped a week and we need a decision on the
+> launch date. Help me write this week's update.
+
+A status report opens with what you said. It shows actions with no owner or no date.
+
+**Choose what comes first when everything is urgent.** Ask:
+
+> Everything on my list is urgent. Help me decide what to do first.
+
+A board opens where you place each task by impact and effort. It asks you to check the
+estimates when most of them look cheap and valuable.
+
+If no board opens yet, connect the plugin once: on its page in your app, under Connectors.
+
 ## A review only when you ask
 
 Your boards go to your own agent. Your agent reviews a board when you ask it to. Only

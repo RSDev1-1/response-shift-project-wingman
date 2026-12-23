@@ -1,6 +1,6 @@
 ---
 name: project-wingman
-description: Project context and framework boards for project managers. Use at the start of any work on a project, before answering on its scope, plan, risks, people or changes. Where the server lists recall_project_context, first look up what the PM already decided or agreed, then save the decisions, actions, meeting results, changes and lessons they state. Use it too when they need to write a charter, agree or cut scope, break the work down, schedule it, size risks, track issues, map stakeholders, assign roles, assess a change request, write a status update, run a lessons-learned review or decide what comes first, even when they name no framework, such as what could sink the project or what to tell the sponsor this week. Opens project charter, scope statement, work breakdown structure, schedule, risk register, RAID log, stakeholder map, RACI, change request, status report, lessons learned, MoSCoW, Eisenhower matrix, Impact vs Effort and SWOT as boards. Open the fitting board with what they gave you, then answer.
+description: Project context and framework boards for project managers. Use at the start of any work on a project, before answering on its scope, plan, risks, people or changes. Where the server lists recall_project_context, first look up what the PM already decided or agreed, then save the decisions, actions, meeting results, changes and lessons they state. Use it too when they need to write a charter, agree or cut scope, break the work down, schedule it, size risks, track issues, map stakeholders, assign roles, assess a change request, write a status update, run a lessons-learned review or decide what comes first, even when they name no framework, such as what could sink the project or what to tell the sponsor this week. A PM with a move in six weeks and three worries sees which weighs most and which has no owner. Opens risk register, charter, schedule, RAID log, RACI, status report and more as boards. Open the fitting board with what they gave you, then answer.
 ---
 
 # Project frameworks as boards
@@ -9,14 +9,14 @@ The Project Wingman server lists its frameworks with `list_frameworks` and opens
 
 The board does two things a table in the chat does not. It shows the PM checks worked out by code from their entries, such as a big risk with no owner, a dependency that points back in time, or a scope where most items are a Must. And it marks every entry you supplied yourself until the PM changes or confirms it.
 
-## Not connected yet? Help first, then say so once
+## Not connected yet? Ask about connecting first
 
-Look for the Project Wingman tools, also among tools you can search for or load. If the server is not there at all, the PM has added the plugin but has not connected it in this app, or has it turned off for this chat. Then:
+Look for the Project Wingman tools, also among tools you can search for or load. If the server is not there at all, the PM has added the plugin but has not connected it in this app, or has it turned off for this chat.
 
-- Answer their question in text, working through the framework that fits (step 6). Never hold back help because the server is not connected.
-- After your answer, say once, in one line, that this opens as a board they can edit and score once Project Wingman is connected and turned on in this app, and that connecting takes one sign-in with a Response Shift account.
-- Say it once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
-- If they ask how to connect it, tell them where this app lists its connectors if you know, and say so if you do not.
+- The board for their request opens only through the connection. Once Project Wingman is connected, you open it with what the PM already told you.
+- So start with the connection, before other work on the request. In two or three lines, say what the board would show them for this question, such as which risks weigh most on their own ratings and which of those have no owner, and where to connect: on this plugin's page, under Connectors (one sign-in with a Response Shift account). Ask whether they want to connect now or go on without the board, and wait for the answer.
+- If they go on without it, help fully in text, working through the framework that fits (step 6). Leave saved notes out.
+- Ask once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
 
 ## 1. Choose the framework
 

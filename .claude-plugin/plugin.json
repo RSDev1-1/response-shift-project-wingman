@@ -1,8 +1,8 @@
 {
   "name": "project-wingman",
   "displayName": "Project Wingman",
-  "version": "1.1.4",
-  "description": "Fifteen project management frameworks for project managers, as boards in your chat: project charter, risk register, RAID log, work breakdown structure, project schedule, change request, stakeholder map, RACI, status report and more. The board checks your entries as you work and marks what your agent filled in. If configured in your account, it also keeps your projects with their registers, decisions and status reports, and a second brain of your notes, so your agent can look them up in a later chat. Keeping work is off for each app until you allow it. A board is sent to a Response Shift reviewer only when you ask for a review. Boards are free with any Response Shift account.",
+  "version": "1.1.5",
+  "description": "See what could sink your project, choose what comes first and send a status update your sponsor can act on. Tell your agent what is going on, such as a move in six weeks and three worries. The fitting board opens in your chat with your risks filled in; you rate them, and it ranks them and shows high risks with no owner. Fifteen project management frameworks for project managers: project charter, risk register, RAID log, work breakdown structure, project schedule, change request, stakeholder map, RACI, status report and more. The board checks your entries as you work and marks what your agent filled in. If configured in your account, it also keeps your projects with their registers, decisions and status reports, and a second brain of your notes, so your agent can look them up in a later chat. Keeping work is off for each app until you allow it. A board is sent to a Response Shift reviewer only when you ask for a review. Boards are free with any Response Shift account.",
   "author": {
     "name": "Response Shift",
     "url": "https://responseshift.com"
