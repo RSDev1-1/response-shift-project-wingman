@@ -59,7 +59,8 @@ model writes is stored or shown.
 The first time you use it, Claude asks you to sign in with a Response Shift account.
 Creating one is free. Each account has 60 tool calls an hour and 300 a day, shared by
 all the apps you connect and by Product Wingman. Response Shift stores a board only when
-you save it to a project. It keeps your account id with your connections and this hour's
+you save it to a project. It keeps your account id with your connections, the
+day you first opened a board with each and the first later day you opened one again, this hour's
 and today's call counts, a credit record for each review you ask for, and an anonymous daily count of use per tool,
 framework and kind of app. Read the [privacy statement](https://project.responseshift.com/plugin/privacy).
 
