@@ -36,7 +36,10 @@ A status report opens with what you said. It shows actions with no owner or no d
 A board opens where you place each task by impact and effort. It asks you to check the
 estimates when most of them look cheap and valuable.
 
-If no board opens yet, connect the plugin once: on its page in your app, under Connectors.
+## Set it up once
+
+Add the plugin, press **Finish setup** on its page and sign in once. Then ask in any chat.
+If the setup is done and no board opens, press **Connect** on the same page, under Connectors.
 
 ## A review only when you ask
 

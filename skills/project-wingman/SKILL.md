@@ -13,8 +13,9 @@ The board does two things a table in the chat does not. It shows the PM checks w
 
 Look for the Project Wingman tools, also among tools you can search for or load. If the server is not there at all, the PM has added the plugin but has not connected it in this app, or has it turned off for this chat.
 
-- The board for their request opens only through the connection. Once Project Wingman is connected, you open it with what the PM already told you.
-- So start with the connection, before other work on the request. In two or three lines, say what the board would show them for this question, such as which risks weigh most on their own ratings and which of those have no owner, and where to connect: on this plugin's page, under Connectors (one sign-in with a Response Shift account). Ask whether they want to connect now or go on without the board, and wait for the answer.
+- The board for their request opens only through the connection. Once Project Wingman is connected, you open it with what the PM already told you, whatever they write next. They do not have to ask again.
+- So start with the connection, before other work on the request. If you can search the app's connectors, search for project-wingman in this first reply, so the app can show its card with a Connect button. Without a card, name the one button: on this plugin's page, Finish setup, or Connect under Connectors if the setup is done (one sign-in with a Response Shift account).
+- Say in two lines what the board would show them for this question, such as which risks weigh most on their own ratings and which of those have no owner. Ask whether they want to connect now or go on without the board, and wait for the answer.
 - If they go on without it, help fully in text, working through the framework that fits (step 6). Leave saved notes out.
 - Ask once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
 
