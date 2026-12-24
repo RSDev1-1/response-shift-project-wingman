@@ -9,6 +9,15 @@ The Project Wingman server lists its frameworks with `list_frameworks` and opens
 
 The board does two things a table in the chat does not. It shows the PM checks worked out by code from their entries, such as a big risk with no owner, a dependency that points back in time, or a scope where most items are a Must. And it marks every entry you supplied yourself until the PM changes or confirms it.
 
+## Asked what this can do? Show it in the same reply
+
+An example is "I have the project-wingman plugin. Please walk me through what it can do". The PM is finding out whether this is worth their time, and a summary alone hides the part they can use: the screen in the chat. Their question already asks to see it, so open a screen in this reply without offering it first.
+
+- Start with the full summary: the boards by what they help decide, what a board does that a table does not, and saved notes and projects where the server lists them. Leave out limits and tool names.
+- Then open one screen. What they chose when they connected decides which. If they let you remember their work, call `open_project_workspace` with `view` set to `setup`: it shows a short setup form once, then a start screen with their own work. If they chose boards only (the server's instructions or that call's answer say so), or the server does not list `recall_project_context`, open a board with a small made-up example, such as three risks on the risk register. Say that it is an example to write over, and list every entry in `assumed`.
+- After it, say in one or two lines what to do on that screen and what they could ask you next, and wait.
+- Not connected yet? Give the summary, then go on as the next section says. What they receive after connecting is this same screen.
+
 ## Not connected yet? Ask about connecting first
 
 Look for the Project Wingman tools, also among tools you can search for or load. If the server is not there at all, the PM has added the plugin but has not connected it in this app, or has it turned off for this chat.
@@ -79,7 +88,7 @@ If no board appears for another reason, for example in a terminal, work through 
 - At the start of work on a project, and before answering a question that earlier work may bear on, call `recall_project_context` with the topic in the PM's words, `project` set when you know which one and, in `terms`, other words for the same thing: notes are found by their words. Use what comes back in your answer; say when nothing was found.
 - One answer holds one project. When the result names other projects with matches, ask the PM which one they mean, or call again with it. Never carry what one project's notes say into another project's work unless the PM asks.
 - When the PM states a decision, an action, what a meeting settled, a change, a lesson or what a stakeholder wants, save it with `save_project_notes`: a kind, a title, a one-line summary, the body, the names it is about and, when it is about a kept project, that project. The server files it. Several from one conversation go in one batch.
-- When recall says the second brain is not set up, offer that once in the conversation. `open_project_workspace` with `view` set to `setup` shows the PM a form with the questions: say it is ready, do not list the questions again, and wait. Where no view appears, ask `setup_questions` in the chat and save the answers as one context note with `setup` true. If the PM says no, carry on without it.
+- When recall says the second brain is not set up, offer that once in the conversation, unless they asked what this can do: then open it. `open_project_workspace` with `view` set to `setup` shows the PM a form with the questions: say it is ready, do not list the questions again, and wait. Where no view appears, ask `setup_questions` in the chat and save the answers as one context note with `setup` true. If the PM says no, carry on without it.
 - When the PM pastes existing material or points you at files, save it as separate notes, up to 20 in a call, until all of it is in. Where it is about one kept project, name that project on each; ask when it is not clear which.
 - Where the server's instructions name an import view, use it for material too long for the chat: the PM adds files or text there, and you turn the waiting pieces into notes, five at a time.
 - A save answers with where each note went. Where the app shows that, do not repeat the list; where it does not, tell the PM in short. To undo something, the PM presses Undo there or on their Wingman home page, or asks you to move or archive the note.
