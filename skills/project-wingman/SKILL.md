@@ -1,11 +1,11 @@
 ---
 name: project-wingman
-description: Project context and framework boards for project managers. Use at the start of any work on a project, before answering on its scope, plan, risks, people or changes. Where the server lists recall_project_context, first look up what the PM already decided or agreed, then save the decisions, actions, meeting results, changes and lessons they state. Use it too when they need to write a charter, agree or cut scope, break the work down, schedule it, size risks, track issues, map stakeholders, assign roles, assess a change request, write a status update, run a lessons-learned review or decide what comes first, even when they name no framework, such as what could sink the project or what to tell the sponsor this week. A PM with a move in six weeks and three worries sees which weighs most and which has no owner. Opens risk register, charter, schedule, RAID log, RACI, status report and more as boards. Open the fitting board with what they gave you, then answer.
+description: Framework boards and project context for project managers. Use when the PM's intent is project management work, such as to think a project through, plan it or decide what comes first, write a charter, agree or cut scope, break the work down, schedule it, size risks, track issues, map stakeholders, assign roles, assess a change request, write a status update or run a lessons-learned review, also when they name no framework, such as what could sink the project or what to tell the sponsor this week. The PM added this plugin for that work. It opens risk register, charter, schedule, RAID log, RACI, status report and more as boards, so a PM with a move in six weeks and three worries sees them side by side. Where the PM chose to have their work remembered, look up with recall_project_context what they already decided or agreed when the question may rest on it, and save the decisions, actions, meeting results, changes and lessons they state. Open the fitting board with what they gave you, then answer.
 ---
 
 # Project frameworks as boards
 
-The Project Wingman server lists its frameworks with `list_frameworks` and opens them as boards with `open_framework`. Five more tools open the same boards, each for the frameworks of one kind of work: `scope_plan_board`, `risk_issue_board`, `stakeholder_roles_board`, `status_review_board` and `priority_decision_board`. On some accounts there is also `review_board`. Response Shift runs a model only for `review_board`. The PM signs in once with a free Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework, and the board the PM submits is their input for what you are working on together.
+The Project Wingman server lists its frameworks with `list_frameworks` and opens them as boards with `open_framework`. Five more tools open the same boards, each for the frameworks of one kind of work: `scope_plan_board`, `risk_issue_board`, `stakeholder_roles_board`, `status_review_board` and `priority_decision_board`. On some accounts there is also `review_board`. Response Shift runs a model only for `review_board`. The PM signs in once with a Response Shift account; each account has 60 tool calls an hour and 300 a day. You choose the framework, and the board the PM submits is their input for what you are working on together.
 
 The board does two things a table in the chat does not. It shows the PM checks worked out by code from their entries, such as a big risk with no owner, a dependency that points back in time, or a scope where most items are a Must. And it marks every entry you supplied yourself until the PM changes or confirms it.
 
@@ -18,15 +18,17 @@ An example is "I have the project-wingman plugin. Please walk me through what it
 - After it, say in one or two lines what to do on that screen and what they could ask you next, and wait.
 - Not connected yet? Give the summary, then go on as the next section says. What they receive after connecting is this same screen.
 
-## Not connected yet? Ask about connecting first
+## Not connected yet? Help first, then offer the board
 
-Look for the Project Wingman tools, also among tools you can search for or load. If the server is not there at all, the PM has added the plugin but has not connected it in this app, or has it turned off for this chat.
+Look for the Project Wingman tools, also among tools you can search for or load. If there are none, the PM has added the plugin but has not connected it in this app, or turned it off for this chat.
 
-- The board for their request opens only through the connection. Once Project Wingman is connected, you open it with what the PM already told you, whatever they write next. They do not have to ask again.
-- So start with the connection, before other work on the request. If you can search the app's connectors, search for project-wingman in this first reply, so the app can show its card with a Connect button. Without a card, name the one button: on this plugin's page, Finish setup, or Connect under Connectors if the setup is done (one sign-in with a Response Shift account).
-- Say in two lines what the board would show them for this question, such as which risks weigh most on their own ratings and which of those have no owner. Ask whether they want to connect now or go on without the board, and wait for the answer.
+- Help first. Give a proper, short answer in text before you bring up the board.
+- After the answer, in the same reply, if you can search the app's connectors, search for project-wingman, so the app can show its card with a Connect button.
+- Then offer the board once, in two or three lines, and say why it would help here: their own points side by side, room to go deeper on each, the same board each time and, on a board with scores, an order that moves when they change a number. Leave the board's checks out of it. Add that remembering their work is their choice when they connect, that what they mention is then saved as they work, and that they see each save and can undo it. For example: "A risk register would put your three worries side by side, the same register on every project. Change a rating and the order moves, so you can line up your thinking and go deeper on each one. If you connect Project Wingman and choose to have your work remembered, the decisions, actions and changes you mention are saved as we talk, and you see each save and can undo it."
+- End with a question one word can answer. With a card, such as "Want the board? Press Connect on the card, one sign-in." Without one, such as "Want the board? Say yes and I will get you connected."
+- When they say yes and no card showed, give the steps: open Plugins in this app, choose Project Wingman, press Finish setup, or Connect under Connectors if the setup is done (one sign-in with a Response Shift account), then come back here. Once it is connected, open the board with what the PM already told you.
 - If they go on without it, help fully in text, working through the framework that fits (step 6). Leave saved notes out.
-- Ask once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
+- Offer once in a conversation, and only when a framework fits what they asked. Say nothing about prices or plans, and do not send them to a website.
 
 ## 1. Choose the framework
 
@@ -84,16 +86,16 @@ If no board appears for another reason, for example in a terminal, work through 
 
 ## 8. Second brain, where the server lists it
 
-- Some accounts also keep a second brain of project notes: the server then lists `recall_project_context`.
+- The PM chooses when they connect whether Project Wingman remembers their work. Where they chose that, it keeps a second brain of project notes: the server lists `recall_project_context`, and its instructions do not say the connection is for boards only.
 - At the start of work on a project, and before answering a question that earlier work may bear on, call `recall_project_context` with the topic in the PM's words, `project` set when you know which one and, in `terms`, other words for the same thing: notes are found by their words. Use what comes back in your answer; say when nothing was found.
 - One answer holds one project. When the result names other projects with matches, ask the PM which one they mean, or call again with it. Never carry what one project's notes say into another project's work unless the PM asks.
-- When the PM states a decision, an action, what a meeting settled, a change, a lesson or what a stakeholder wants, save it with `save_project_notes`: a kind, a title, a one-line summary, the body, the names it is about and, when it is about a kept project, that project. The server files it. Several from one conversation go in one batch.
+- When the PM states a decision, an action, what a meeting settled, a change, a lesson, what a stakeholder wants or other context about their project work that would help them recall it in a later chat, save it with `save_project_notes`: a kind, a title, a one-line summary, the body, the names it is about and, when it is about a kept project, that project. The server files it. Several from one conversation go in one batch.
 - When recall says the second brain is not set up, offer that once in the conversation, unless they asked what this can do: then open it. `open_project_workspace` with `view` set to `setup` shows the PM a form with the questions: say it is ready, do not list the questions again, and wait. Where no view appears, ask `setup_questions` in the chat and save the answers as one context note with `setup` true. If the PM says no, carry on without it.
-- When the PM pastes existing material or points you at files, save it as separate notes, up to 20 in a call, until all of it is in. Where it is about one kept project, name that project on each; ask when it is not clear which.
-- Where the server's instructions name an import view, use it for material too long for the chat: the PM adds files or text there, and you turn the waiting pieces into notes, five at a time.
+- When the PM pastes existing material in the chat or adds a file there, decide what in it is worth keeping and save that as separate notes, up to 20 in a call. They see each save and can undo it. Where it is about one kept project, name that project on each; ask when it is not clear which.
+- For files, and for material too long for the chat, the PM can add it themselves in the import box: where the server's instructions name an import view, open it, or say that the same box is on their Wingman pages. You turn the waiting pieces into notes, five at a time.
 - A save answers with where each note went. Where the app shows that, do not repeat the list; where it does not, tell the PM in short. To undo something, the PM presses Undo there or on their Wingman home page, or asks you to move or archive the note.
 - When a saved note is wrong or outdated, update it or save one that supersedes it; delete one only when the PM asks.
-- Save nothing the PM asks to keep out. For other people save only a name, a role and what they said about the project.
+- Keep each note true to what was said. Save nothing that is not about the PM's project work, and nothing the PM asks to keep out. For other people save only a name, a role and what they said about the project.
 
 ## Boundaries
 

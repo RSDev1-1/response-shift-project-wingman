@@ -5,7 +5,8 @@ The boards, the checks they run and the optional Response Shift review are built
 Response Shift's project management knowledge.
 
 Ask your agent about your project. It picks the framework that fits, or more than
-one, and opens it as a board with what you already said. Anything your agent filled
+one, and opens it as a board with what you already said: the same board
+each time, with your own points side by side. Anything your agent filled
 in is marked as its own until you change or confirm it. You drag, score and edit,
 and the board shows what your entries add up to as you work: a big risk with no
 owner, a task planned before what it depends on, a scope where most things are a
@@ -61,7 +62,7 @@ learned, MoSCoW, Eisenhower matrix, Impact vs Effort and SWOT.
 
 ## Your work, kept between chats
 
-If configured in your account, Project Wingman also keeps:
+If you choose it when you connect, Project Wingman also keeps:
 
 - **Projects:** one project from start to close, with its charter, schedule, registers,
   decisions, change requests, status reports and lessons. A board you submit for a step
