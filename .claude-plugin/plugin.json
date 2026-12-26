@@ -1,7 +1,7 @@
 {
   "name": "project-wingman",
   "displayName": "Project Wingman",
-  "version": "1.1.8",
+  "version": "1.1.9",
   "description": "The same board on every project when you size your risks, plan the work or write a status update your sponsor can act on. Tell your agent what is going on, such as a move in six weeks and three worries. The fitting board opens in your chat with your risks filled in, so you see them side by side and can go deeper on each one. Rate them yourself, change a rating, and the order moves. To start, press Finish setup and sign in once. Fifteen project management frameworks for project managers: project charter, risk register, RAID log, work breakdown structure, project schedule, change request, stakeholder map, RACI, status report and more. If you choose it when you connect, it also keeps your projects with their registers, decisions and status reports, and a second brain that fills in as you work: the decisions, actions and changes you mention are saved, you see each save and can undo it, and your agent can look them up in a later chat. Keeping work is off for each app until you allow it. The board checks your entries as you work and marks what your agent filled in. A board is sent to a Response Shift reviewer only when you ask for a review. Boards are free with any Response Shift account.",
   "author": {
     "name": "Response Shift",
